@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.env
+reporte_alertas.csv
+ReadME.txt
+*.vmdk
+*.vmx
+*.vmem
+*.log
